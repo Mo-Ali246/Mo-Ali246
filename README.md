@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey, I'm Jayoma 👋
 
-<!--
-**Mo-Ali246/Mo-Ali246** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a junior CS student at the University of Houston (graduating May 2027) with a Business minor,
+building things at the intersection of software, AI, and real-world impact.
 
-Here are some ideas to get you started:
+## What I'm Working On
+- **Bilsol** — an AI agent and digital solutions platform
+- **Altrugive** — a charitable giving web platform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- **Languages:** C++, Python, JavaScript, SQL
+- **Frameworks & Libraries:** React, Node.js
+- **Tools & Platforms:** Git, Azure, MySQL, POSIX threads
+- **Concepts:** Operating Systems, Systems Architecture, Algorithms, 
+  Virtual Memory, Database Design, Machine Learning
+
+## Experience
+- SWE Intern @ Hamco Logistics
+- System Architecture Intern @ Mash ATMs
+
+## Certifications
+- Harvard CS50x
+- Stanford Machine Learning Specialization
+- NVIDIA GPU Acceleration in C++
+
+## Fun Facts
+- Founded The Auto Society at UH 🚗
+- Captain of an intramural soccer team and represented UH in cricket
+- Entrepreneurship minor because startups need more than just code
+
+📬 mabilaltx@gmail.com
