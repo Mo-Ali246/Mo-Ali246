@@ -1,4 +1,4 @@
-# Hey, I'm Jayoma 👋
+# Hey, I'm Ali 👋
 
 I'm a junior CS student at the University of Houston (graduating May 2027) with a Business minor,
 building things at the intersection of software, AI, and real-world impact.
